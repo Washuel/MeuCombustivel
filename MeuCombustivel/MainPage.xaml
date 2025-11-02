@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MeuCombustivel.MainPage"
+             Background="#f2f4f7"
+             Title="Cálculo de Combustível">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,40"
+            Spacing="20"
+            HorizontalOptions="Center"
+            VerticalOptions="Center">
+            
+            <!-- Imagem da Tela -->
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                HorizontalOptions="Center"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+            <Label
+                Text="Cálculo de Combustível"
+                FontSize="28"
+                FontAttributes="Bold"
+                TextColor="#1f1f1f"
+                HorizontalOptions="Center" />
+            
+
+            <!-- Campo Marca/Modelo -->
+            <Frame CornerRadius="10" Padding="10" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout>
+                    <Label Text="Marca do Veículo:" FontSize="16" TextColor="#444" />
+                    <Entry x:Name="txt_marca" Placeholder="Ex: Honda " FontSize="16" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="10" Padding="10" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout>
+                    <Label Text="Modelo do Veículo:" FontSize="16" TextColor="#444" />
+                    <Entry x:Name="txt_modelo" Placeholder="Ex: City " FontSize="16" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Campo Preço do Combustível -->
+            <Frame CornerRadius="10" Padding="10" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout>
+                    <Label Text="Preço do Etanol:" FontSize="16" TextColor="#444"/>
+                    <Entry x:Name="txt_etanol" Placeholder="R$ " Keyboard="Numeric" FontSize="16" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="10" Padding="10" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout>
+                    <Label Text="Preço da Gasolina:" FontSize="16" TextColor="#444" />
+                    <Entry x:Name="txt_gasolina" Placeholder="R$ " Keyboard="Numeric" FontSize="16"/>
+                </VerticalStackLayout>
+            </Frame>
+            
+            <Button Text="Qual compensa mais?" 
+                    Clicked="Button_Clicked"
+                    BackgroundColor="#0078D7"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="20"
+                    HeightRequest="50"
+                    HorizontalOptions="Fill"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
